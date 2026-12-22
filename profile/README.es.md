@@ -22,6 +22,7 @@ En el campus, el proyecto mantiene una ludoteca abierta a estudiantes y a la com
 ## Proyectos
 
 - [Chronos](https://github.com/Ludoteca-Unasp-EC): juego de cartas sobre cronología bíblica creado junto al [Museo de Arqueología Bíblica (MAB)](https://mab.unasp.edu.br/), con edición física y adaptación digital para web, escritorio y móvil.
+- [Brand Kit](https://github.com/Ludoteca-Unasp-EC/brand): identidad visual, colores, tipografía y logotipos oficiales de Savepoint.
 - Excelência: juego de mesa original de Savepoint.
 - ComTexto e InVerso: juegos y dinámicas semanales para jóvenes basadas en las lecciones de la Escuela Sabática.
 - Play&Save: libros y materiales enfocados en juegos y misión.

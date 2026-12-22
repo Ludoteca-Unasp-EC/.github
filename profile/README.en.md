@@ -22,6 +22,7 @@ On campus, Savepoint runs a game space open to students and the local community 
 ## Projects
 
 - [Chronos](https://github.com/Ludoteca-Unasp-EC): a biblical chronology card game created with the [Museum of Biblical Archaeology (MAB)](https://mab.unasp.edu.br/), available as a physical game and a digital adaptation for web, desktop, and mobile.
+- [Brand Kit](https://github.com/Ludoteca-Unasp-EC/brand): official Savepoint visual identity, colors, typography, and SVG logos.
 - Excelência: an original board game by Savepoint.
 - ComTexto and InVerso: weekly youth games and group activities based on the Sabbath School lessons.
 - Play&Save: books and materials connecting games and mission.
